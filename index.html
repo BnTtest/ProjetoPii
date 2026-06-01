@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Work+Sans:wght@700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+  <title>Bruno Pipas</title>
+</head>
+
+<body>
+  <p>
+    Bruno <br />
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="fancy">PIPAS</span>
+  </p>
+
+  <img class="background" src="game/assets/images/background12.png" />
+
+  <img
+    class="kite floating"
+    src="game/assets/images/kitefloating.png"
+    alt="Pipa"
+  />
+
+  <div class="button-container">
+    <button id="play_btn" class="btn-84">Play</button>
+  </div>
+
+  <section class="home-info-panel">
+    <div class="home-section">
+      <h2>Escolha sua Pipa</h2>
+
+      <div class="home-kite-grid">
+        <button class="home-kite-card selected" data-kite="0">
+          <img src="game/assets/images/pipas/kite.png" alt="Pipa 1" />
+          <span>Pipa 1</span>
+        </button>
+
+        <button class="home-kite-card" data-kite="1">
+          <img src="game/assets/images/pipas/kite1.png" alt="Pipa 2" />
+          <span>Pipa 2</span>
+        </button>
+
+        <button class="home-kite-card" data-kite="2">
+          <img src="game/assets/images/pipas/kite2.png" alt="Pipa 3" />
+          <span>Pipa 3</span>
+        </button>
+
+        <button class="home-kite-card" data-kite="3">
+          <img src="game/assets/images/pipas/kite3.png" alt="Pipa 4" />
+          <span>Pipa 4</span>
+        </button>
+
+        <button class="home-kite-card" data-kite="4">
+          <img src="game/assets/images/pipas/kite4.png" alt="Pipa 5" />
+          <span>Pipa 5</span>
+        </button>
+
+        <button class="home-kite-card raia" data-kite="5">
+          <img src="game/assets/images/pipas/raia1.png" alt="Raia 1" />
+          <span>Raia 1</span>
+        </button>
+
+        <button class="home-kite-card raia" data-kite="6">
+          <img src="game/assets/images/pipas/raia2.png" alt="Raia 2" />
+          <span>Raia 2</span>
+        </button>
+
+        <button class="home-kite-card raia" data-kite="7">
+          <img src="game/assets/images/pipas/raia3.png" alt="Raia 3" />
+          <span>Raia 3</span>
+        </button>
+
+        <button class="home-kite-card raia" data-kite="8">
+          <img src="game/assets/images/pipas/raia4.png" alt="Raia 4" />
+          <span>Raia 4</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="home-section">
+      <h2>Escolha sua Linha</h2>
+
+      <div class="home-line-grid">
+        <button class="home-line-card" data-line="algodao">
+          <strong>Algodão</strong>
+          <span>Controle alto, corte baixo e boa estabilidade.</span>
+
+          <div class="line-mini-stats">
+            <div class="line-mini-label">Corte</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 35%"></div></div>
+
+            <div class="line-mini-label">Resistência</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 80%"></div></div>
+
+            <div class="line-mini-label">Controle</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 95%"></div></div>
+          </div>
+        </button>
+
+        <button class="home-line-card" data-line="cerol">
+          <strong>Cerol</strong>
+          <span>Equilibrada para combate, com corte e controle médios.</span>
+
+          <div class="line-mini-stats">
+            <div class="line-mini-label">Corte</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 62%"></div></div>
+
+            <div class="line-mini-label">Resistência</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 60%"></div></div>
+
+            <div class="line-mini-label">Controle</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 75%"></div></div>
+          </div>
+        </button>
+
+        <button class="home-line-card" data-line="chilena">
+          <strong>Chilena</strong>
+          <span>Mais agressiva no corte, mas exige mais controle.</span>
+
+          <div class="line-mini-stats">
+            <div class="line-mini-label">Corte</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 78%"></div></div>
+
+            <div class="line-mini-label">Resistência</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 52%"></div></div>
+
+            <div class="line-mini-label">Controle</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 62%"></div></div>
+          </div>
+        </button>
+
+        <button class="home-line-card selected" data-line="indonesian">
+          <strong>Indonésia</strong>
+          <span>Corte extremo, rápida e perigosa, porém mais frágil.</span>
+
+          <div class="line-mini-stats">
+            <div class="line-mini-label">Corte</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 95%"></div></div>
+
+            <div class="line-mini-label">Resistência</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 42%"></div></div>
+
+            <div class="line-mini-label">Controle</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 50%"></div></div>
+          </div>
+        </button>
+
+        <button class="home-line-card" data-line="dyneema">
+          <strong>Dyneema</strong>
+          <span>Muito resistente, boa para segurar pipa e resistir ao vento.</span>
+
+          <div class="line-mini-stats">
+            <div class="line-mini-label">Corte</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 50%"></div></div>
+
+            <div class="line-mini-label">Resistência</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 95%"></div></div>
+
+            <div class="line-mini-label">Controle</div>
+            <div class="line-mini-bar"><div class="line-mini-fill" style="width: 78%"></div></div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    let selectedKiteIndex = 0;
+    let selectedLineType = 'indonesian';
+
+    const kiteCards = document.querySelectorAll('.home-kite-card');
+    const lineCards = document.querySelectorAll('.home-line-card');
+
+    kiteCards.forEach(card => {
+      card.addEventListener('click', () => {
+        kiteCards.forEach(item => item.classList.remove('selected'));
+        card.classList.add('selected');
+
+        selectedKiteIndex = Number(card.dataset.kite);
+      });
+    });
+
+    lineCards.forEach(card => {
+      card.addEventListener('click', () => {
+        lineCards.forEach(item => item.classList.remove('selected'));
+        card.classList.add('selected');
+
+        selectedLineType = card.dataset.line;
+      });
+    });
+
+    document.getElementById('play_btn').addEventListener('click', () => {
+      localStorage.setItem('brunoPipas.selectedKiteIndex', String(selectedKiteIndex));
+      localStorage.setItem('brunoPipas.selectedLineType', selectedLineType);
+
+      window.location.href = './game/index.html';
+    });
+  </script>
+</body>
+</html>
